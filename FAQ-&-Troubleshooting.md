@@ -9,10 +9,10 @@ In practice this means Gemma can receive a high-level instruction like "find all
 *   **Q: Is this free?**
     A: Yes. The CLI itself is open-source under AGPL-3.0. It's designed to work with the Google AI Studio API, which offers both a free tier and paid options. While you can use Gemma CLI entirely with the free tier, upgrading to a paid plan unlocks higher rate limits and increased usage capacity. Gemma CLI automatically manages rate limits for both tiers.
 
-*   Q: Why use Gemma when you can make Gemini calls on the same free API?
+*   **Q: Why use Gemma when you can make Gemini calls on the same free API?**
     A: Quota isolation and performance. Each model (Gemma and Gemini) has its own rate limits, whether you're using the free or paid tiers. The dual-agent pipeline leverages this to maintain responsiveness even when one model is experiencing rate limits. Paid tiers offer significantly higher rate limits for both models. Unlike Gemini, Gemma can be ran locally with no rate limiting.
 
-*   Q: Can Gemma create her own tools?
+*   **Q: Can Gemma create her own tools?**
     A: Yes. Gemma can write the code for new tools - she knows the tool structure and can produce a complete, ready-to-deploy .ps1 file. Hypothetically limitless capability! (arduino-cli implementation - on the roadmap.
 
 ---
