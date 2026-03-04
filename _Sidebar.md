@@ -12,6 +12,7 @@
 * [[Tool Development Guide]]
 * [[System Architecture]]
 * [[Pester Testing Suite]]
+* [[Project Roadmap]]
 
 ### 🧠   Advanced Features
 * [[Dual-Model Pipelines]]
