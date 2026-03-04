@@ -44,7 +44,7 @@ Simply prefix your query with the pipeline name:
 
 ## 📊 Benefits of the Pipeline
 
-*   **Quota Isolation**: Since Gemma and Gemini use independent API quota buckets, these pipelines help you bypass rate limits on a single model.
+*   **Quota Isolation**: Since Gemma and Gemini use independent API quota buckets, these pipelines help you avoid hitting rate limits on a single model.
 *   **Intermediate Reasoning**: The CLI displays every intermediate step (the raw answer, the corrections, the synthesis) so you can see exactly how the AI arrived at the conclusion.
 *   **Hybrid Intelligence**: It combines the high-fidelity multimodal reasoning of Gemini with the precise, agentic logic of the Gemma workstation.
 
