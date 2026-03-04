@@ -23,7 +23,7 @@ In practice this means Gemma can receive a high-level instruction like "find all
 *   **Q: How secure is my API key?**
       A: Gemma CLI uses **Windows DPAPI (Data Protection API)**. Your key is encrypted using your Windows User SID. It is never stored in plain text, and even if someone copies your `apikey.xml` file, they cannot decrypt it on another machine.
 
-*   **Q: How do I change or reset my API key?
+*   **Q: How do I change or reset my API key?**
       A: Type **`/resetkey`** in the interactive loop. This will delete the encrypted file and quit. On your next launch, you will be prompted for a new key.
 
 ---
